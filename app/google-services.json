@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "97985072328",
+    "firebase_url": "https://esp32serverroommonitor-default-rtdb.firebaseio.com",
+    "project_id": "esp32serverroommonitor",
+    "storage_bucket": "esp32serverroommonitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97985072328:android:92996199430be78d37a9fd",
+        "android_client_info": {
+          "package_name": "com.example.esp32serverroommonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByyOzmofLhLApFKYNyEtFwhDf-Y35pwaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
